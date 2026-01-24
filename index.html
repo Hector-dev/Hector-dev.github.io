@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Héctor Rodríguez | Backend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <canvas id="stars"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">HR</div>
+        <div class="nav-links">
+            <a href="#about">Sobre mí</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#experience">Experiencia</a>
+            <a href="#contact">Contacto</a>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+                <img src="img/width_412.jpg" alt="Foto de Héctor Rodríguez" class="avatar reveal">
+                <div>
+                    <h1 class="reveal">Héctor Rodríguez</h1>
+                    <p class="subtitle reveal">TSU en Informática & Estudiante de Ingeniería</p>
+                </div>
+            </div>
+            <p class="description reveal">Especialista en arquitecturas Backend con Python y sistemas ciber-físicos.</p>
+            <div class="cta-group reveal">
+                <a href="mailto:hectorrdev@gmail.com" class="btn-primary">Contactar</a>
+                <a href="#experience" class="btn-secondary">Ver Experiencia</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <div style="margin-top:12px;color:var(--muted)">
+            <strong>Email:</strong> <a href="mailto:hectorrdev@gmail.com">hectorrdev@gmail.com</a> &nbsp; • &nbsp; <strong>Teléfono:</strong> +58 412-847-3222<br>
+            <strong>Ubicación:</strong> Miranda, Santa Teresa del Tuy, Urb Dos Laguna
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <i data-lucide="code-2"></i>
+                <h3>Backend</h3>
+                <p>Python (FastAPI, Django), Node.js, SQL (PostgreSQL)</p>
+            </div>
+            <div class="skill-card reveal">
+                <i data-lucide="shield-check"></i>
+                <h3>Ciberseguridad</h3>
+                <p>Criptografía de clave pública y seguridad aplicada.</p>
+            </div>
+            <div class="skill-card reveal">
+                <i data-lucide="cpu"></i>
+                <h3>IA & Hardware</h3>
+                <p>Machine Learning, Prompt Engineering y Modelado CAD.</p>
+            </div>
+        </div>
+
+        <section id="experience" class="container">
+            <h2 class="section-title">Trayectoria Profesional</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <span class="date">Sep 2025 – Presente</span>
+                    <h3>Analista de Datos | UNETI</h3>
+                    <p>Liderazgo en el desarrollo de software orientado a la mejora e innovación de procesos institucionales a nivel nacional. Implementación de soluciones de análisis de datos para la optimización de la infraestructura digital universitaria.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="date">May 2024 – Jul 2024</span>
+                    <h3>Pasante en Soporte Técnico | CICPC</h3>
+                    <p>Ejecución de mantenimiento preventivo y correctivo de equipos informáticos en diversos departamentos institucionales. Desarrollo de software especializado para el monitoreo y gestión de servidores críticos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="container">
+            <h2 class="section-title">Educación</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <span class="date">2022 – Presente</span>
+                    <h3>Ingeniería en Informática | UNETI</h3>
+                    <p>Cursando actualmente estudios superiores con enfoque en desarrollo de sistemas y nuevas tecnologías.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="date">TSU (Fecha de Graduación: Dic 2025)</span>
+                    <h3>TSU en Informática | UNETI</h3>
+                    <p>Formación técnica en sistemas, bases de datos y programación.</p>
+                </div>
+                <div class="timeline-item reveal">
+                    <span class="date">2017 – 2022</span>
+                    <h3>Bachiller en Ciencias | U.E.N. "Guillermo Cova"</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="container">
+            <h2 class="section-title">Certificaciones</h2>
+            <p style="color:var(--muted);margin-top:6px">Aquí algunos cursos y certificados:</p>
+            <div class="cert-grid">
+                <a href="img/HECTOR RODRIGUEZ.jpg" target="_blank" class="cert-thumb" title="Foto personal - abrir">
+                    <img src="img/HECTOR RODRIGUEZ.jpg" alt="Foto Héctor">
+                </a>
+                <a href="img/img20260121_19100601.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 1">
+                    <img src="img/img20260121_19100601.jpg.jpeg" alt="Certificado 1">
+                </a>
+                <a href="img/img20260121_19112743.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 2">
+                    <img src="img/img20260121_19112743.jpg.jpeg" alt="Certificado 2">
+                </a>
+            </div>
+            
+        </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <p style="color:var(--muted);margin-top:6px">Proyectos recientes (haz click para ver el repositorio). Sustituye las imágenes de portada en la carpeta <strong>img/</strong> usando los nombres sugeridos.</p>
+        <!-- Carousel de proyectos -->
+        <div class="projects-carousel">
+            <button class="carousel-btn carousel-prev" aria-label="Anterior">◀</button>
+            <div class="carousel-track">
+                <div class="carousel-item">
+                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/farmacia-laravel" data-cover="img/project-farmacia.jpg" data-title="Farmacia - Laravel" data-desc="Sistema de gestión de farmacia desarrollado con Laravel." data-tech="Laravel, PHP, MySQL" data-summary="Sistema de gestión farmacéutica en Laravel 12 (PHP 8.2+)" data-run="composer install;;cp .env.example .env;;php artisan key:generate;;php artisan migrate;;php artisan serve" data-demo="Requiere PHP/Composer o Docker">
+                        <img class="project-cover" src="img/project-farmacia.jpg" alt="Farmacia Laravel - portada">
+                        <div class="project-info"><h3>Farmacia - Laravel</h3></div>
+                    </a>
+                </div>
+                <div class="carousel-item">
+                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/gestor-evidencias-mp" data-cover="img/project-gestor.jpg" data-title="Gestor de Evidencias" data-desc="Herramienta para el manejo y archivado de evidencia institucional." data-tech="Django, Python, PostgreSQL" data-summary="Gestor de evidencias para procesos institucionales; Docker Compose recomendado" data-run="docker-compose up -d;;or: python -m venv venv && venv\\Scripts\\activate && pip install -r requirements.txt && python manage.py runserver" data-demo="Docker recomendado">
+                        <img class="project-cover" src="img/project-gestor.jpg" alt="Gestor Evidencias - portada">
+                        <div class="project-info"><h3>Gestor de Evidencias</h3></div>
+                    </a>
+                </div>
+                <div class="carousel-item">
+                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/sri_lms" data-cover="img/project-sri.jpg" data-title="SRI LMS" data-desc="Plataforma de aprendizaje y gestión de cursos." data-tech="Django, Python, PostgreSQL" data-summary="LMS desarrollado en Django; PostgreSQL y Docker recomendados" data-run="docker-compose up --build;;docker-compose exec web python manage.py migrate && docker-compose exec web python manage.py createsuperuser" data-demo="Docker recomendado">
+                        <img class="project-cover" src="img/project-sri.jpg" alt="SRI LMS - portada">
+                        <div class="project-info"><h3>SRI LMS</h3></div>
+                    </a>
+                </div>
+                <div class="carousel-item">
+                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/Check-server" data-cover="img/project-check.jpg" data-title="Check Server" data-desc="Monitor ligero para comprobación de servidores." data-tech="Python, Tkinter" data-summary="Aplicación de escritorio Python (Tkinter) para monitoreo de servidores" data-run="pip install speedtest-cli ping3 psutil Pillow;;python \"Check_server estable 2.0.py\"" data-demo="Ejecutable local (GUI)">
+                        <img class="project-cover" src="img/project-check.jpg" alt="Check-server - portada">
+                        <div class="project-info"><h3>Check Server</h3></div>
+                    </a>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-next" aria-label="Siguiente">▶</button>
+        </div>
+
+        <!-- Grid de proyectos (placeholders) -->
+        <div class="projects-grid">
+            <!-- Replace src with your cover image at img/project-farmacia.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/farmacia-laravel" target="_blank" rel="noopener" data-cover="img/project-farmacia.jpg" data-title="Farmacia - Laravel" data-desc="Sistema de gestión de farmacia desarrollado con Laravel." data-tech="Laravel, PHP, MySQL">
+                <img class="project-cover" src="img/project-farmacia.jpg" alt="Farmacia Laravel - portada">
+                <div class="project-info">
+                    <h3>Farmacia - Laravel</h3>
+                    <p class="muted">Sistema de gestión de farmacia desarrollado con Laravel.</p>
+                </div>
+            </a>
+
+            <!-- Replace src with your cover image at img/project-gestor.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/gestor-evidencias-mp" target="_blank" rel="noopener" data-cover="img/project-gestor.jpg" data-title="Gestor de Evidencias" data-desc="Herramienta para el manejo y archivado de evidencia institucional." data-tech="PHP, JS">
+                <img class="project-cover" src="img/project-gestor.jpg" alt="Gestor Evidencias - portada">
+                <div class="project-info">
+                    <h3>Gestor de Evidencias</h3>
+                    <p class="muted">Herramienta para el manejo y archivado de evidencia institucional.</p>
+                </div>
+            </a>
+
+            <!-- Replace src with your cover image at img/project-sri.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/sri_lms" target="_blank" rel="noopener" data-cover="img/project-sri.jpg" data-title="SRI LMS" data-desc="Plataforma de aprendizaje y gestión de cursos." data-tech="Node, Express, SQL">
+                <img class="project-cover" src="img/project-sri.jpg" alt="SRI LMS - portada">
+                <div class="project-info">
+                    <h3>SRI LMS</h3>
+                    <p class="muted">Plataforma de aprendizaje y gestión de cursos.</p>
+                </div>
+            </a>
+
+            <!-- Replace src with your cover image at img/project-check.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/Check-server" target="_blank" rel="noopener" data-cover="img\check-server.png" data-title="Check Server" data-desc="Monitor ligero para comprobación de servidores." data-tech="Go, Bash">
+                <img class="project-cover" src="img\check-server.png" alt="Check-server - portada">
+                <div class="project-info">
+                    <h3>Check Server</h3>
+                    <p class="muted">Monitor ligero para comprobación de servidores.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Modal / Vista de proyecto -->
+    <div id="project-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-panel">
+            <button class="modal-close" aria-label="Cerrar">✕</button>
+            <img id="modal-cover" src="" alt="Portada proyecto" class="modal-cover">
+            <div class="modal-body">
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+                <p class="muted" id="modal-tech"></p>
+                <div style="margin:10px 0">
+                    <strong>Ejecutar localmente:</strong>
+                    <pre id="modal-run" style="background:rgba(0,0,0,0.06);padding:10px;border-radius:6px;white-space:pre-wrap;color:var(--text)"></pre>
+                </div>
+                <a id="modal-repo" class="btn-primary" href="#" target="_blank" rel="noopener">Ver Repositorio</a>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="container">
+        <h2 class="section-title">Contactame!</h2>
+        <div class="contact-info">
+            <p><i data-lucide="mail"></i> hectorrdev@gmail.com</p>
+            <p><i data-lucide="phone"></i> +58 412-847-3222</p>
+            <p><i data-lucide="map-pin"></i> Miranda, Santa Teresa del Tuy, Urb Dos Laguna</p>
+        </div>
+        <div class="socials container">
+            <a href="https://github.com/Hector-dev/" class="social-btn" target="_blank" rel="noopener">
+                <i data-lucide="github"></i>
+                <span>GitHub</span>
+            </a>
+            <a href="https://www.instagram.com/alas.tech.ve/" class="social-btn" target="_blank" rel="noopener">
+                <i data-lucide="instagram"></i>
+                <span>Instagram</span>
+            </a>
+            <a href="https://wa.me/584128473222?text=Hola%20H%C3%A9ctor%2C%20me%20gustar%C3%ADa%20contactarte" class="social-btn" target="_blank" rel="noopener">
+                <i data-lucide="phone"></i>
+                <span>WhatsApp</span>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
