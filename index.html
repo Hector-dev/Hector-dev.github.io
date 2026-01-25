@@ -123,38 +123,6 @@
     <section id="projects" class="container">
         <h2 class="section-title">Proyectos</h2>
         <p style="color:var(--muted);margin-top:6px">Proyectos recientes (haz click para ver el repositorio). Sustituye las imágenes de portada en la carpeta <strong>img/</strong> usando los nombres sugeridos.</p>
-        <!-- Carousel de proyectos -->
-        <div class="projects-carousel">
-            <button class="carousel-btn carousel-prev" aria-label="Anterior">◀</button>
-            <div class="carousel-track">
-                <div class="carousel-item">
-                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/farmacia-laravel" data-cover="img/project-farmacia.jpg" data-title="Farmacia - Laravel" data-desc="Sistema de gestión de farmacia desarrollado con Laravel." data-tech="Laravel, PHP, MySQL" data-summary="Sistema de gestión farmacéutica en Laravel 12 (PHP 8.2+)" data-run="composer install;;cp .env.example .env;;php artisan key:generate;;php artisan migrate;;php artisan serve" data-demo="Requiere PHP/Composer o Docker">
-                        <img class="project-cover" src="img/project-farmacia.jpg" alt="Farmacia Laravel - portada">
-                        <div class="project-info"><h3>Farmacia - Laravel</h3></div>
-                    </a>
-                </div>
-                <div class="carousel-item">
-                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/gestor-evidencias-mp" data-cover="img/project-gestor.jpg" data-title="Gestor de Evidencias" data-desc="Herramienta para el manejo y archivado de evidencia institucional." data-tech="Django, Python, PostgreSQL" data-summary="Gestor de evidencias para procesos institucionales; Docker Compose recomendado" data-run="docker-compose up -d;;or: python -m venv venv && venv\\Scripts\\activate && pip install -r requirements.txt && python manage.py runserver" data-demo="Docker recomendado">
-                        <img class="project-cover" src="img/project-gestor.jpg" alt="Gestor Evidencias - portada">
-                        <div class="project-info"><h3>Gestor de Evidencias</h3></div>
-                    </a>
-                </div>
-                <div class="carousel-item">
-                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/sri_lms" data-cover="img/project-sri.jpg" data-title="SRI LMS" data-desc="Plataforma de aprendizaje y gestión de cursos." data-tech="Django, Python, PostgreSQL" data-summary="LMS desarrollado en Django; PostgreSQL y Docker recomendados" data-run="docker-compose up --build;;docker-compose exec web python manage.py migrate && docker-compose exec web python manage.py createsuperuser" data-demo="Docker recomendado">
-                        <img class="project-cover" src="img/project-sri.jpg" alt="SRI LMS - portada">
-                        <div class="project-info"><h3>SRI LMS</h3></div>
-                    </a>
-                </div>
-                <div class="carousel-item">
-                    <a class="project-card" href="#" data-repo="https://github.com/Hector-dev/Check-server" data-cover="img/project-check.jpg" data-title="Check Server" data-desc="Monitor ligero para comprobación de servidores." data-tech="Python, Tkinter" data-summary="Aplicación de escritorio Python (Tkinter) para monitoreo de servidores" data-run="pip install speedtest-cli ping3 psutil Pillow;;python \"Check_server estable 2.0.py\"" data-demo="Ejecutable local (GUI)">
-                        <img class="project-cover" src="img/project-check.jpg" alt="Check-server - portada">
-                        <div class="project-info"><h3>Check Server</h3></div>
-                    </a>
-                </div>
-            </div>
-            <button class="carousel-btn carousel-next" aria-label="Siguiente">▶</button>
-        </div>
-
         <!-- Grid de proyectos (placeholders) -->
         <div class="projects-grid">
             <!-- Replace src with your cover image at img/project-farmacia.jpg -->
@@ -239,4 +207,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
