@@ -26,24 +26,93 @@
     <section id="hero" class="hero">
         <div class="container hero-content">
             <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
-                <img src="img/width_412.jpg" alt="Foto de Héctor Rodríguez" class="avatar reveal">
+                <img src="img/1.jpeg" alt="Foto de Héctor Rodríguez" class="avatar reveal">
                 <div>
                     <h1 class="reveal">Héctor Rodríguez</h1>
                     <p class="subtitle reveal">TSU en Informática & Estudiante de Ingeniería</p>
                 </div>
             </div>
             <p class="description reveal">Especialista en arquitecturas Backend con Python y sistemas ciber-físicos.</p>
+            <br />
             <div class="cta-group reveal">
-                <a href="mailto:hectorrdev@gmail.com" class="btn-primary">Contactar</a>
+                <a href="https://wa.me/584128473222?text=Hola%20H%C3%A9ctor%2C%20me%20gustar%C3%ADa%20contactarte" class="btn-primary">Contactar</a>
                 <a href="#experience" class="btn-secondary">Ver Experiencia</a>
             </div>
         </div>
     </section>
 
     <section id="about" class="container">
-        <div style="margin-top:12px;color:var(--muted)">
-            <strong>Email:</strong> <a href="mailto:hectorrdev@gmail.com">hectorrdev@gmail.com</a> &nbsp; • &nbsp; <strong>Teléfono:</strong> +58 412-847-3222<br>
-            <strong>Ubicación:</strong> Miranda, Santa Teresa del Tuy, Urb Dos Laguna
+        <div class="about-grid">
+            <div class="about-main reveal" style="margin-top:12px;color:var(--muted)">
+                <h2 class="section-title">Sobre mí</h2>
+                <p>Especialista en arquitecturas Backend con Python y sistemas ciber-físicos. TSU en Informática y estudiante de Ingeniería. Desarrollo soluciones enfocadas en rendimiento, seguridad y mantenibilidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2 class="section-title">Proyectos</h2>
+        <p style="color:var(--muted);margin-top:6px">Proyectos recientes (haz click para ver el repositorio). Sustituye las imágenes de portada en la carpeta <strong>img/</strong> usando los nombres sugeridos.</p>
+
+        <!-- Grid de proyectos (placeholders) -->
+        <div class="projects-grid">
+            <!-- Replace src with your cover image at img/project-farmacia.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/farmacia-laravel" target="_blank" rel="noopener" data-title="Farmacia - Laravel" data-desc="Sistema de gestión de farmacia desarrollado con Laravel." data-tech="Laravel, PHP, MySQL">
+                <img class="project-cover" src="img/1.jpeg" alt="Farmacia Laravel - portada">
+                <div class="project-info">
+                    <h3>Farmacia - Laravel</h3>
+                    <p class="muted">Sistema de gestión de farmacia desarrollado con Laravel.</p>
+                    <div class="tech">Laravel, PHP, MySQL</div>
+                </div>
+                <div class="project-gallery">
+                    <img src="img/1.jpeg" alt="Farmacia screenshot 1">
+                    <img src="img/width_412.jpg" alt="Farmacia screenshot 2">
+                </div>
+            </a>
+
+            <!-- Replace src with your cover image at img/project-gestor.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/gestor-evidencias-mp" target="_blank" rel="noopener" data-title="Gestor de Evidencias" data-desc="Herramienta para el manejo y archivado de evidencia institucional." data-tech="PHP, JS">
+                <img class="project-cover" src="img/sge/portada.png" alt="Gestor Evidencias - portada">
+                <div class="project-info">
+                    <h3>Gestor de Evidencias</h3>
+                    <p class="muted">Herramienta para el manejo y archivado de evidencia institucional.</p>
+                    <div class="tech">PHP, JS</div>
+                </div>
+                <div class="project-gallery">
+                    <img src="img/sge/sge.png" alt="Gestor screenshot 1">
+                    <img src="img/sge/sge2.png" alt="Gestor screenshot 2">
+                    <img src="img/sge/sge4.png" alt="Gestor screenshot 3">
+                    <img src="img/sge/sge5.png" alt="Gestor screenshot 4">
+                </div>
+            </a>
+
+            <!-- Replace src with your cover image at img/project-sri.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/sri_lms" target="_blank" rel="noopener" data-title="SRI LMS" data-desc="Plataforma de aprendizaje y gestión de cursos." data-tech="Node, Express, SQL">
+                <img class="project-cover" src="img/sri/portada.png" alt="SRI LMS - portada">
+                <div class="project-info">
+                    <h3>SRI LMS</h3>
+                    <p class="muted">Plataforma de aprendizaje y gestión de cursos.</p>
+                    <div class="tech">Node, Express, SQL</div>
+                </div>
+                <div class="project-gallery">
+                    <img src="img/sri/sri1.png" alt="SRI screenshot 1">
+                    <img src="img/sri/sri2.png" alt="SRI screenshot 2">
+                </div>
+            </a>
+            </a>
+
+            <!-- Replace src with your cover image at img/project-check.jpg -->
+            <a class="project-card" href="https://github.com/Hector-dev/Check-server" target="_blank" rel="noopener" data-title="Check Server" data-desc="Monitor ligero para comprobación de servidores." data-tech="Go, Bash">
+                <img class="project-cover" src="img/check-server/portada.png" alt="Check-server - portada">
+                <div class="project-info">
+                    <h3>Check Server</h3>
+                    <p class="muted">Monitor ligero para comprobación de servidores.</p>
+                    <div class="tech">Go, Bash</div>
+                </div>
+                <div class="project-gallery">
+                    <img src="img/check-server/portada.png" alt="Check-server screenshot 1">
+                </div>
+            </a>
         </div>
     </section>
 
@@ -107,61 +176,20 @@
             <h2 class="section-title">Certificaciones</h2>
             <p style="color:var(--muted);margin-top:6px">Aquí algunos cursos y certificados:</p>
             <div class="cert-grid">
-                <a href="img/HECTOR RODRIGUEZ.jpg" target="_blank" class="cert-thumb" title="Foto personal - abrir">
-                    <img src="img/HECTOR RODRIGUEZ.jpg" alt="Foto Héctor">
+                <a href="img\certificados/HECTOR RODRIGUEZ.jpg" target="_blank" class="cert-thumb" title="Foto personal - abrir">
+                    <img src="img\certificados/HECTOR RODRIGUEZ.jpg" alt="Foto Héctor">
                 </a>
-                <a href="img/img20260121_19100601.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 1">
-                    <img src="img/img20260121_19100601.jpg.jpeg" alt="Certificado 1">
+                <a href="img\certificados/img20260121_19100601.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 1">
+                    <img src="img\certificados/img20260121_19100601.jpg.jpeg" alt="Certificado 1">
                 </a>
-                <a href="img/img20260121_19112743.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 2">
-                    <img src="img/img20260121_19112743.jpg.jpeg" alt="Certificado 2">
+                <a href="img\certificados/img20260121_19112743.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 2">
+                    <img src="img\certificados/img20260121_19112743.jpg.jpeg" alt="Certificado 2">
                 </a>
             </div>
             
         </section>
 
-    <section id="projects" class="container">
-        <h2 class="section-title">Proyectos</h2>
-        <p style="color:var(--muted);margin-top:6px">Proyectos recientes (haz click para ver el repositorio). Sustituye las imágenes de portada en la carpeta <strong>img/</strong> usando los nombres sugeridos.</p>
-        <!-- Grid de proyectos (placeholders) -->
-        <div class="projects-grid">
-            <!-- Replace src with your cover image at img/project-farmacia.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/farmacia-laravel" target="_blank" rel="noopener" data-cover="img/project-farmacia.jpg" data-title="Farmacia - Laravel" data-desc="Sistema de gestión de farmacia desarrollado con Laravel." data-tech="Laravel, PHP, MySQL">
-                <img class="project-cover" src="img/project-farmacia.jpg" alt="Farmacia Laravel - portada">
-                <div class="project-info">
-                    <h3>Farmacia - Laravel</h3>
-                    <p class="muted">Sistema de gestión de farmacia desarrollado con Laravel.</p>
-                </div>
-            </a>
-
-            <!-- Replace src with your cover image at img/project-gestor.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/gestor-evidencias-mp" target="_blank" rel="noopener" data-cover="img/project-gestor.jpg" data-title="Gestor de Evidencias" data-desc="Herramienta para el manejo y archivado de evidencia institucional." data-tech="PHP, JS">
-                <img class="project-cover" src="img/project-gestor.jpg" alt="Gestor Evidencias - portada">
-                <div class="project-info">
-                    <h3>Gestor de Evidencias</h3>
-                    <p class="muted">Herramienta para el manejo y archivado de evidencia institucional.</p>
-                </div>
-            </a>
-
-            <!-- Replace src with your cover image at img/project-sri.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/sri_lms" target="_blank" rel="noopener" data-cover="img/project-sri.jpg" data-title="SRI LMS" data-desc="Plataforma de aprendizaje y gestión de cursos." data-tech="Node, Express, SQL">
-                <img class="project-cover" src="img/project-sri.jpg" alt="SRI LMS - portada">
-                <div class="project-info">
-                    <h3>SRI LMS</h3>
-                    <p class="muted">Plataforma de aprendizaje y gestión de cursos.</p>
-                </div>
-            </a>
-
-            <!-- Replace src with your cover image at img/project-check.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/Check-server" target="_blank" rel="noopener" data-cover="img\check-server.png" data-title="Check Server" data-desc="Monitor ligero para comprobación de servidores." data-tech="Go, Bash">
-                <img class="project-cover" src="img\check-server.png" alt="Check-server - portada">
-                <div class="project-info">
-                    <h3>Check Server</h3>
-                    <p class="muted">Monitor ligero para comprobación de servidores.</p>
-                </div>
-            </a>
-        </div>
-    </section>
+    
 
     <!-- Modal / Vista de proyecto -->
     <div id="project-modal" class="modal" aria-hidden="true">
@@ -207,5 +235,4 @@
 
     <script src="script.js"></script>
 </body>
-
 </html>
