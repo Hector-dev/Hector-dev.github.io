@@ -1,238 +1,177 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Héctor Rodríguez | Backend Developer</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Héctor Rodríguez — Backend e infraestructura</title>
+<meta name="description" content="Backend e infraestructura. Herramientas de seguridad para sistemas viejos, regulados o en producción. Python, PostgreSQL, Docker, Linux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <canvas id="stars"></canvas>
 
-    <nav class="navbar">
-        <div class="logo">HR</div>
-        <div class="nav-links">
-            <a href="#about">Sobre mí</a>
-            <a href="#skills">Habilidades</a>
-            <a href="#experience">Experiencia</a>
-            <a href="#contact">Contacto</a>
+<header class="masthead">
+  <a class="masthead__name" href="#top">Héctor Rodríguez</a>
+  <nav class="masthead__nav">
+    <a href="https://github.com/Hector-dev" target="_blank" rel="noopener">GitHub</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="mailto:hectorrdev@gmail.com">Email</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="intro">
+    <h1>Construyo herramientas para sistemas que nadie quiere tocar: infraestructura vieja, regulada o en producción.</h1>
+    <p class="intro__stack">Python · FastAPI · PostgreSQL · Docker · Linux · Proxmox</p>
+    <p class="intro__note">
+      Backend e infraestructura. Vengo del lado del cumplimiento normativo —auditorías PKI bajo
+      Norma SUSCERTE N° 040, ETSI e ISO/IEC 27001— y eso cambia cómo escribo software: con evidencia,
+      no con afirmaciones.
+    </p>
+  </section>
+
+  <section class="section" id="evidencia">
+    <h2 class="section__label">Evidencia</h2>
+    <div class="section__body">
+      <p class="lede">Lo que sigue no son adjetivos. Son cifras que puedes verificar en el repositorio público de <a href="https://github.com/Hector-dev/CVE-AEGIS" target="_blank" rel="noopener">CVE-AEGIS</a>.</p>
+      <dl class="ledger">
+        <div class="ledger__item">
+          <dt>Releases publicadas</dt>
+          <dd><span data-stat="releases">14</span><small data-stat="latest">v0.16.20</small></dd>
         </div>
-    </nav>
-
-    <section id="hero" class="hero">
-        <div class="container hero-content">
-            <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
-                <img src="img/1.jpeg" alt="Foto de Héctor Rodríguez" class="avatar reveal">
-                <div>
-                    <h1 class="reveal">Héctor Rodríguez</h1>
-                    <p class="subtitle reveal">TSU en Informática & Estudiante de Ingeniería</p>
-                </div>
-            </div>
-            <p class="description reveal">Especialista en arquitecturas Backend con Python y sistemas ciber-físicos.</p>
-            <br />
-            <div class="cta-group reveal">
-                <a href="https://wa.me/584128473222?text=Hola%20H%C3%A9ctor%2C%20me%20gustar%C3%ADa%20contactarte" class="btn-primary">Contactar</a>
-                <a href="#experience" class="btn-secondary">Ver Experiencia</a>
-            </div>
+        <div class="ledger__item">
+          <dt>Archivos de test</dt>
+          <dd>57</dd>
         </div>
-    </section>
-
-    <section id="about" class="container">
-        <div class="about-grid">
-            <div class="about-main reveal" style="margin-top:12px;color:var(--muted)">
-                <h2 class="section-title">Sobre mí</h2>
-                <p>Especialista en arquitecturas Backend con Python y sistemas ciber-físicos. TSU en Informática y estudiante de Ingeniería. Desarrollo soluciones enfocadas en rendimiento, seguridad y mantenibilidad.</p>
-            </div>
+        <div class="ledger__item">
+          <dt>Módulos de API</dt>
+          <dd>16</dd>
         </div>
-    </section>
-
-    <section id="projects" class="container">
-        <h2 class="section-title">Proyectos</h2>
-        <p style="color:var(--muted);margin-top:6px">Proyectos recientes (haz click para ver el repositorio). Sustituye las imágenes de portada en la carpeta <strong>img/</strong> usando los nombres sugeridos.</p>
-
-        <!-- Grid de proyectos (placeholders) -->
-        <div class="projects-grid">
-            <!-- Replace src with your cover image at img/project-farmacia.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/farmacia-laravel" target="_blank" rel="noopener" data-title="Farmacia - Laravel" data-desc="Sistema de gestión de farmacia desarrollado con Laravel." data-tech="Laravel, PHP, MySQL">
-                <img class="project-cover" src="img/1.jpeg" alt="Farmacia Laravel - portada">
-                <div class="project-info">
-                    <h3>Farmacia - Laravel</h3>
-                    <p class="muted">Sistema de gestión de farmacia desarrollado con Laravel.</p>
-                    <div class="tech">Laravel, PHP, MySQL</div>
-                </div>
-                <div class="project-gallery">
-                    <img src="img/1.jpeg" alt="Farmacia screenshot 1">
-                    <img src="img/width_412.jpg" alt="Farmacia screenshot 2">
-                </div>
-            </a>
-
-            <!-- Replace src with your cover image at img/project-gestor.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/gestor-evidencias-mp" target="_blank" rel="noopener" data-title="Gestor de Evidencias" data-desc="Herramienta para el manejo y archivado de evidencia institucional." data-tech="PHP, JS">
-                <img class="project-cover" src="img/sge/portada.png" alt="Gestor Evidencias - portada">
-                <div class="project-info">
-                    <h3>Gestor de Evidencias</h3>
-                    <p class="muted">Herramienta para el manejo y archivado de evidencia institucional.</p>
-                    <div class="tech">PHP, JS</div>
-                </div>
-                <div class="project-gallery">
-                    <img src="img/sge/sge.png" alt="Gestor screenshot 1">
-                    <img src="img/sge/sge2.png" alt="Gestor screenshot 2">
-                    <img src="img/sge/sge4.png" alt="Gestor screenshot 3">
-                    <img src="img/sge/sge5.png" alt="Gestor screenshot 4">
-                </div>
-            </a>
-
-            <!-- Replace src with your cover image at img/project-sri.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/sri_lms" target="_blank" rel="noopener" data-title="SRI LMS" data-desc="Plataforma de aprendizaje y gestión de cursos." data-tech="Node, Express, SQL">
-                <img class="project-cover" src="img/sri/portada.png" alt="SRI LMS - portada">
-                <div class="project-info">
-                    <h3>SRI LMS</h3>
-                    <p class="muted">Plataforma de aprendizaje y gestión de cursos.</p>
-                    <div class="tech">Node, Express, SQL</div>
-                </div>
-                <div class="project-gallery">
-                    <img src="img/sri/sri1.png" alt="SRI screenshot 1">
-                    <img src="img/sri/sri2.png" alt="SRI screenshot 2">
-                </div>
-            </a>
-            </a>
-
-            <!-- Replace src with your cover image at img/project-check.jpg -->
-            <a class="project-card" href="https://github.com/Hector-dev/Check-server" target="_blank" rel="noopener" data-title="Check Server" data-desc="Monitor ligero para comprobación de servidores." data-tech="Go, Bash">
-                <img class="project-cover" src="img/check-server/portada.png" alt="Check-server - portada">
-                <div class="project-info">
-                    <h3>Check Server</h3>
-                    <p class="muted">Monitor ligero para comprobación de servidores.</p>
-                    <div class="tech">Go, Bash</div>
-                </div>
-                <div class="project-gallery">
-                    <img src="img/check-server/portada.png" alt="Check-server screenshot 1">
-                </div>
-            </a>
+        <div class="ledger__item">
+          <dt>ADRs</dt>
+          <dd>2<small>decisiones de arquitectura</small></dd>
         </div>
-    </section>
-
-    <section id="skills" class="container">
-        <h2 class="section-title">Habilidades Técnicas</h2>
-        <div class="skills-grid">
-            <div class="skill-card reveal">
-                <i data-lucide="code-2"></i>
-                <h3>Backend</h3>
-                <p>Python (FastAPI, Django), Node.js, SQL (PostgreSQL)</p>
-            </div>
-            <div class="skill-card reveal">
-                <i data-lucide="shield-check"></i>
-                <h3>Ciberseguridad</h3>
-                <p>Criptografía de clave pública y seguridad aplicada.</p>
-            </div>
-            <div class="skill-card reveal">
-                <i data-lucide="cpu"></i>
-                <h3>IA & Hardware</h3>
-                <p>Machine Learning, Prompt Engineering y Modelado CAD.</p>
-            </div>
-        </div>
-
-        <section id="experience" class="container">
-            <h2 class="section-title">Trayectoria Profesional</h2>
-            <div class="timeline">
-                <div class="timeline-item reveal">
-                    <span class="date">Sep 2025 – Presente</span>
-                    <h3>Analista de Datos | UNETI</h3>
-                    <p>Liderazgo en el desarrollo de software orientado a la mejora e innovación de procesos institucionales a nivel nacional. Implementación de soluciones de análisis de datos para la optimización de la infraestructura digital universitaria.</p>
-                </div>
-                <div class="timeline-item reveal">
-                    <span class="date">May 2024 – Jul 2024</span>
-                    <h3>Pasante en Soporte Técnico | CICPC</h3>
-                    <p>Ejecución de mantenimiento preventivo y correctivo de equipos informáticos en diversos departamentos institucionales. Desarrollo de software especializado para el monitoreo y gestión de servidores críticos.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="container">
-            <h2 class="section-title">Educación</h2>
-            <div class="timeline">
-                <div class="timeline-item reveal">
-                    <span class="date">2022 – Presente</span>
-                    <h3>Ingeniería en Informática | UNETI</h3>
-                    <p>Cursando actualmente estudios superiores con enfoque en desarrollo de sistemas y nuevas tecnologías.</p>
-                </div>
-                <div class="timeline-item reveal">
-                    <span class="date">TSU (Fecha de Graduación: Dic 2025)</span>
-                    <h3>TSU en Informática | UNETI</h3>
-                    <p>Formación técnica en sistemas, bases de datos y programación.</p>
-                </div>
-                <div class="timeline-item reveal">
-                    <span class="date">2017 – 2022</span>
-                    <h3>Bachiller en Ciencias | U.E.N. "Guillermo Cova"</h3>
-                </div>
-            </div>
-        </section>
-
-        <section id="certifications" class="container">
-            <h2 class="section-title">Certificaciones</h2>
-            <p style="color:var(--muted);margin-top:6px">Aquí algunos cursos y certificados:</p>
-            <div class="cert-grid">
-                <a href="img\certificados/HECTOR RODRIGUEZ.jpg" target="_blank" class="cert-thumb" title="Foto personal - abrir">
-                    <img src="img\certificados/HECTOR RODRIGUEZ.jpg" alt="Foto Héctor">
-                </a>
-                <a href="img\certificados/img20260121_19100601.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 1">
-                    <img src="img\certificados/img20260121_19100601.jpg.jpeg" alt="Certificado 1">
-                </a>
-                <a href="img\certificados/img20260121_19112743.jpg.jpeg" target="_blank" class="cert-thumb" title="Certificado 2">
-                    <img src="img\certificados/img20260121_19112743.jpg.jpeg" alt="Certificado 2">
-                </a>
-            </div>
-            
-        </section>
-
-    
-
-    <!-- Modal / Vista de proyecto -->
-    <div id="project-modal" class="modal" aria-hidden="true">
-        <div class="modal-backdrop"></div>
-        <div class="modal-panel">
-            <button class="modal-close" aria-label="Cerrar">✕</button>
-            <img id="modal-cover" src="" alt="Portada proyecto" class="modal-cover">
-            <div class="modal-body">
-                <h3 id="modal-title"></h3>
-                <p id="modal-desc"></p>
-                <p class="muted" id="modal-tech"></p>
-                <div style="margin:10px 0">
-                    <strong>Ejecutar localmente:</strong>
-                    <pre id="modal-run" style="background:rgba(0,0,0,0.06);padding:10px;border-radius:6px;white-space:pre-wrap;color:var(--text)"></pre>
-                </div>
-                <a id="modal-repo" class="btn-primary" href="#" target="_blank" rel="noopener">Ver Repositorio</a>
-            </div>
-        </div>
+      </dl>
     </div>
+  </section>
 
-    <footer id="contact" class="container">
-        <h2 class="section-title">Contactame!</h2>
-        <div class="contact-info">
-            <p><i data-lucide="mail"></i> hectorrdev@gmail.com</p>
-            <p><i data-lucide="phone"></i> +58 412-847-3222</p>
-            <p><i data-lucide="map-pin"></i> Miranda, Santa Teresa del Tuy, Urb Dos Laguna</p>
-        </div>
-        <div class="socials container">
-            <a href="https://github.com/Hector-dev/" class="social-btn" target="_blank" rel="noopener">
-                <i data-lucide="github"></i>
-                <span>GitHub</span>
-            </a>
-            <a href="https://www.instagram.com/alas.tech.ve/" class="social-btn" target="_blank" rel="noopener">
-                <i data-lucide="instagram"></i>
-                <span>Instagram</span>
-            </a>
-            <a href="https://wa.me/584128473222?text=Hola%20H%C3%A9ctor%2C%20me%20gustar%C3%ADa%20contactarte" class="social-btn" target="_blank" rel="noopener">
-                <i data-lucide="phone"></i>
-                <span>WhatsApp</span>
-            </a>
-        </div>
-    </footer>
+  <section class="section" id="proyectos">
+    <h2 class="section__label">Proyectos</h2>
+    <div class="section__body">
 
-    <script src="script.js"></script>
+      <article class="record record--lead">
+        <div class="record__head">
+          <h3><a href="https://github.com/Hector-dev/CVE-AEGIS" target="_blank" rel="noopener">CVE-AEGIS</a></h3>
+          <p class="record__stack">Python · FastAPI · React · SQLite · NVD API</p>
+        </div>
+        <p class="record__what">Detección no intrusiva de vulnerabilidades en sistemas legados. Escanea puertos, identifica servicios y cruza los resultados con la base de datos nacional de CVE.</p>
+        <p class="record__why">Empezó como un proyecto de hackathon. Sigue vivo porque el problema era real: hay infraestructura que no admite un escaneo agresivo, y aun así necesita saber qué tiene abierto.</p>
+        <ul class="record__facts">
+          <li>16 módulos de API: escaneo, hallazgos, evidencias, alertas, flota, reportes</li>
+          <li>ADRs, especificación funcional y matriz de trazabilidad</li>
+          <li>Integración continua en verde sobre cada push</li>
+          <li>Instalador con systemd, imágenes Docker y agente de flota</li>
+        </ul>
+      </article>
+
+      <article class="record">
+        <div class="record__head">
+          <h3><a href="https://github.com/Hector-dev/firmador-suscerte" target="_blank" rel="noopener">Firmador electrónico</a></h3>
+          <p class="record__stack">Electron · Python</p>
+        </div>
+        <p class="record__what">Aplicación de escritorio para firmar PDF con certificado digital <code>.p12</code> / <code>.pfx</code>.</p>
+        <p class="record__why">Publicada en Microsoft Store a través de Partner Center. Es el proyecto que menos brilla en GitHub y el único que un desconocido puede instalar en dos clics.</p>
+      </article>
+
+      <article class="record">
+        <div class="record__head">
+          <h3><a href="https://github.com/Hector-dev/Plataforma_Educativa_Cacique_Tamanaco" target="_blank" rel="noopener">Plataforma Cacique Tamanaco</a></h3>
+          <p class="record__stack">TypeScript · PostgreSQL · Docker</p>
+        </div>
+        <p class="record__what">Plataforma educativa institucional. Tech Lead de la Célula 04 (Servicios e Innovación).</p>
+        <p class="record__why">Coordiné backend, frontend y QA; estandaricé autenticación por roles y diseñé el esquema de datos con sincronización local/LAN. Mi primer trabajo donde el cuello de botella no era el código, sino la coordinación.</p>
+      </article>
+
+      <article class="record">
+        <div class="record__head">
+          <h3><a href="https://github.com/Hector-dev/lucina-wallpaper-engine" target="_blank" rel="noopener">Lucina Wallpaper Engine</a></h3>
+          <p class="record__stack">Shell · mpv · FFmpeg · Wayland</p>
+        </div>
+        <p class="record__what">Motor de fondos animados para Wayland con perfiles de decodificación por hardware.</p>
+        <p class="record__why">Licencia MIT, instalador, servicio systemd y changelog versionado. Lo escribí porque uso Arch y no existía algo que no derritiera la batería.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="trabajo">
+    <h2 class="section__label">Trabajo</h2>
+    <div class="section__body">
+      <dl class="work">
+        <div class="work__item">
+          <dt>Actualidad</dt>
+          <dd>
+            <strong>Analista de Seguridad Informática</strong> · SUSCERTE — GDSI, ex Gerencia de PKI
+            <span>Validación de auditorías PKI y evaluación de cumplimiento bajo Norma SUSCERTE N° 040, ETSI e ISO/IEC 27001. Inspecciones a Proveedores de Servicios de Certificación.</span>
+          </dd>
+        </div>
+        <div class="work__item">
+          <dt>Desde sep 2025</dt>
+          <dd>
+            <strong>Analista de Datos</strong> · UNETI
+            <span>Desarrollo de software para procesos institucionales a nivel nacional y análisis de datos para la infraestructura digital universitaria.</span>
+          </dd>
+        </div>
+        <div class="work__item">
+          <dt>May – jul 2024</dt>
+          <dd>
+            <strong>Pasante de Soporte Técnico</strong> · CICPC
+            <span>Mantenimiento preventivo y correctivo en distintos departamentos, y desarrollo de software para el monitoreo de servidores críticos.</span>
+          </dd>
+        </div>
+      </dl>
+
+      <p class="work__edu">
+        Ingeniería en Sistemas e Informática, UNETI (en curso) · TSU en Informática, UNETI (2025)
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <h2 class="section__label">Stack</h2>
+    <div class="section__body">
+      <dl class="stack">
+        <div><dt>Backend</dt><dd>Python, FastAPI, Django, TypeScript, Node.js, PHP/Laravel</dd></div>
+        <div><dt>Datos</dt><dd>PostgreSQL, SQLite, diseño de esquemas, RBAC</dd></div>
+        <div><dt>Infraestructura</dt><dd>Linux (Arch, Pop!_OS), Docker Compose, Proxmox VE, systemd, Tailscale, VPS</dd></div>
+        <div><dt>Calidad</dt><dd>pytest, pruebas automatizadas, GitHub Actions, releases versionados</dd></div>
+        <div><dt>Seguridad</dt><dd>Auditoría PKI, Norma SUSCERTE N° 040, ETSI, ISO/IEC 27001, análisis de vulnerabilidades (Nmap, CVE)</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="contacto">
+    <h2 class="section__label">Contacto</h2>
+    <div class="section__body">
+      <p class="lede">Disponible para trabajo remoto por horas o por proyecto. Español nativo; inglés en curso.</p>
+      <ul class="links">
+        <li><a href="mailto:hectorrdev@gmail.com">hectorrdev@gmail.com</a></li>
+        <li><a href="https://github.com/Hector-dev" target="_blank" rel="noopener">github.com/Hector-dev</a></li>
+        <li><a href="https://wa.me/584128473222" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+      <p class="muted">Miranda, Venezuela.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Héctor Rodríguez — construido con HTML y CSS. Sin frameworks.</p>
+</footer>
+
+<script src="script.js" defer></script>
 </body>
 </html>
